@@ -1,0 +1,9 @@
+steps:
+- name: 'gcr.io/cloud-builders/docker'
+  args:
+  - 'build'
+  - '-t'
+  - 'europe-west1-docker.pkg.dev/vibecoding-neo/backend-veterinaria/backend:${SHORT_SHA}'
+  - '.'
+images:
+- 'europe-west1-docker.pkg.dev/vibecoding-neo/backend-veterinaria/backend:${SHORT_SHA}'
